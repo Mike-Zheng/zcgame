@@ -648,6 +648,28 @@
       "source": "https://kenney.nl/assets/input-prompts"
     },
     {
+      "file": "assets/icons/input/xbox_dpad_horizontal.png",
+      "eagleId": "MW02A9G8FRGDM",
+      "pack": [
+        "Input Prompts",
+        "Xbox Series",
+        "Double",
+        "128x128"
+      ],
+      "source": "https://kenney.nl/assets/input-prompts"
+    },
+    {
+      "file": "assets/icons/input/xbox_dpad_vertical.png",
+      "eagleId": "MW02A9GFG8OWW",
+      "pack": [
+        "Input Prompts",
+        "Xbox Series",
+        "Double",
+        "128x128"
+      ],
+      "source": "https://kenney.nl/assets/input-prompts"
+    },
+    {
       "file": "assets/icons/input/xbox_dpad_left.png",
       "eagleId": "MW02A9G9U4ZY4",
       "pack": [
